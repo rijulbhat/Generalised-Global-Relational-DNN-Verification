@@ -1,0 +1,19 @@
+Global Specification Verification Results
+==================================================
+
+Property 1:
+  Individual verification rate: 0.00%
+  Global spec verification rate: 0.00%
+  Global spec status: Status.UNKNOWN
+  Baseline verification rate: 0.00%
+
+Summary:
+Total properties: 1
+Average global verification rate: 0.00%
+Average baseline verification rate: 0.00%
+
+Configuration:
+Network: debug.net
+Dataset: MNIST
+Epsilon: 6.0
+Count per property: 2
